@@ -5,8 +5,8 @@
 # NON usa gunicorn.conf.py — gli args sono inline.
 [Unit]
 Description=Gunicorn MagixPromotion
-After=network.target postgresql.service redis.service
-Requires=postgresql.service
+After=network.target pgsql.service redis.service
+Requires=pgsql.service
 
 [Service]
 User=magix

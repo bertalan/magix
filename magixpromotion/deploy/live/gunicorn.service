@@ -9,8 +9,8 @@ After=network.target postgresql.service redis.service
 Requires=postgresql.service
 
 [Service]
-User=www
-Group=www
+User=magix
+Group=magix
 WorkingDirectory=/www/wwwroot/magixpromotion.com/magixpromotion
 Environment="PATH=/www/wwwroot/magixpromotion.com/venv/bin"
 Environment="DJANGO_SETTINGS_MODULE=config.settings.production"
